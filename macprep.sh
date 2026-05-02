@@ -1,0 +1,1 @@
+brew install --cask temurin@25
